@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">simuladorAposentadoria</string>
+    <string name="digite">Digite aqui sua idade</string>
+    <string name="calcular">Calcular</string>
+    <string name="nome">Gabriel Vago - Info V</string>
+</resources>
